@@ -14,17 +14,26 @@
 body {
   box-sizing: border-box;
   margin: 0;
+  padding: 0;
+}
+
+header {
   padding: 4px;
 }
 
-.nav-link {
+main {
+  padding-right: 4px;
+  padding-left: 4px;
+}
+
+nav a {
   color: #2e5584;
   text-decoration: none;
   padding: 8px 14px;
   border-radius: 6px;
 }
 
-.nav-link:hover {
+nav a:hover {
   color: #e8eef6;
   background-color: #2e5584;
 }
@@ -40,4 +49,14 @@ article {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 5px;
+}
+
+footer {
+  background-color: #2e5584;
+  color: white;
+}
+
+footer p {
+  margin: 0;
+  padding: 5px;
 }
