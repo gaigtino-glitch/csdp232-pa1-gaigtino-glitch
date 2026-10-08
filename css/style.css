@@ -7,3 +7,24 @@
      1. Page basics   2. Header and navigation   3. Content
      4. Tables and lists   5. Footer
    ========================================================== */
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 4px;
+}
+
+.nav-link {
+  color: #2e5584;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: #e8eef6;
+  background-color: #2e5584;
+}
