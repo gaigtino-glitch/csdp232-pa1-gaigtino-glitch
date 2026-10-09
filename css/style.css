@@ -18,7 +18,17 @@ body {
 }
 
 header {
-  padding: 4px;
+  background-color: #2e5584;
+  color: #e8eef6;
+  padding: 16px;
+}
+
+header h1 {
+  color: #ffffff;
+}
+
+header p {
+  color: #e8eef6;
 }
 
 main {
@@ -27,15 +37,15 @@ main {
 }
 
 nav a {
-  color: #2e5584;
+  color: #e8eef6;
   text-decoration: none;
   padding: 8px 14px;
   border-radius: 6px;
 }
 
 nav a:hover {
-  color: #e8eef6;
-  background-color: #2e5584;
+  color: #2e5584;
+  background-color: #e8eef6;
 }
 
 article {
