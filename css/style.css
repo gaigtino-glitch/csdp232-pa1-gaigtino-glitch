@@ -70,3 +70,10 @@ footer p {
   margin: 0;
   padding: 5px;
 }
+
+h2 {
+  color: #2e5584;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e8eef6;
+  margin-bottom: 12px;
+}
