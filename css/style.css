@@ -81,3 +81,7 @@ h2 {
 section {
   margin-top: 24px;
 }
+
+main a {
+  color: #2e5584;
+}
