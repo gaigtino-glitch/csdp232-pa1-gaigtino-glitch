@@ -106,3 +106,7 @@ td {
 tr:nth-child(even) td {
   background-color: #e8eef6;
 }
+
+li {
+  margin-bottom: 8px;
+}
