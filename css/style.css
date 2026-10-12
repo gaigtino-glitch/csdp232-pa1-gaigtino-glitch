@@ -85,3 +85,24 @@ section {
 main a {
   color: #2e5584;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #2e5584;
+  color: #e8eef6;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #c8d6e8;
+}
+
+tr:nth-child(even) td {
+  background-color: #e8eef6;
+}
