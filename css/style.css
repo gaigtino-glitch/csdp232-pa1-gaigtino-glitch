@@ -110,3 +110,15 @@ tr:nth-child(even) td {
 li {
   margin-bottom: 8px;
 }
+
+blockquote {
+  border-left: 4px solid #2e5584;
+  background-color: #e8eef6;
+  padding: 12px 16px;
+  margin: 0;
+}
+
+blockquote p {
+  color: #2e5584;
+  font-style: italic;
+}
