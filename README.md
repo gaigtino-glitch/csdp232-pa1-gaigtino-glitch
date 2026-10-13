@@ -30,8 +30,14 @@ The `<h1>` inside `<header>` is targeted by two rules that both set the `color` 
 `header h1` wins. It has a higher specificity score because it names two elements instead of one. It also directly targets the `<h1>`, while `header` only sets the color on the parent and lets it trickle down. Direct rules always beat inherited ones, so the `<h1>` shows up white instead of light blue.
 
 ### 2. Inheritance
-<!-- Name one property that an element inherits from a parent in your stylesheet,
-     and one property that is NOT inherited. Explain how you can tell. -->
+
+**Inherited property:** `color`
+
+The `<p>` inside `<header>` inherits `color: #e8eef6` from the `header` rule. `color` is an inherited property, so it flows down from parent to child automatically. You can tell because there is no rule directly targeting `header p` for color. It just picks it up from the parent.
+
+**Non-inherited property:** `padding`
+
+`header` has `padding: 16px`, but that padding does not pass down to the `<h1>` or `<p>` inside it. You can tell because if you check the `<h1>` in DevTools, it shows no padding coming from the header. Layout properties like padding and margin stop at the element they are set on.
 
 ### 3. DevTools evidence
 <!-- Describe what your screenshot shows. The image file is screenshots/devtools-cascade.png -->
