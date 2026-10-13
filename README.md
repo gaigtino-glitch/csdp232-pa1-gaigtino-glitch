@@ -20,9 +20,14 @@ CSDP 232 · Internet Programming · Fall 2026
 Answer in your own words. Point to real rules in your `css/style.css`.
 
 ### 1. Two rules, one element
-<!-- Name one element on your site that is targeted by two rules that set the SAME property.
-     Copy both selectors, give each selector's specificity score (IDs, classes, elements),
-     and explain which rule wins and why. -->
+
+The `<h1>` inside `<header>` is targeted by two rules that both set the `color` property.
+
+`header` — specificity (0, 0, 1) — sets `color: #e8eef6`
+
+`header h1` — specificity (0, 0, 2) — sets `color: #ffffff`
+
+`header h1` wins. It has a higher specificity score because it names two elements instead of one. It also directly targets the `<h1>`, while `header` only sets the color on the parent and lets it trickle down. Direct rules always beat inherited ones, so the `<h1>` shows up white instead of light blue.
 
 ### 2. Inheritance
 <!-- Name one property that an element inherits from a parent in your stylesheet,
