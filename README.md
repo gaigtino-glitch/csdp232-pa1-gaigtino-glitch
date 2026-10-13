@@ -42,6 +42,4 @@ Answer in your own words. Point to real rules in your `css/style.css`.
 
 ## AI use statement
 
-<!-- If you used no AI tools, write: "I did not use AI tools for this assignment."
-     If you used one within the Green or Yellow tier, name the tool, the purpose,
-     and how you used or changed its output. -->
+I used Claude to double check my work and learn the proper coding assets.
