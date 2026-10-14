@@ -59,6 +59,10 @@ main {
   background-color: #e8eef6;
 }
 
+.nav-link:focus {
+  outline: 3px solid #e8eef6;
+}
+
 /* 3. Content */
 
 article {
