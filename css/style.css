@@ -110,6 +110,10 @@ main a {
   color: #2e5584;
 }
 
+a[target="_blank"] {
+  text-decoration: underline;
+}
+
 /* 4. Tables and lists */
 
 table {
