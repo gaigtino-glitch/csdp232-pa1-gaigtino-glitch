@@ -73,7 +73,12 @@ footer p {
   padding: 5px;
 }
 
+h1 {
+  font-size: 2rem;
+}
+
 h2 {
+  font-size: 1.3rem;
   color: #2e5584;
   padding-bottom: 6px;
   border-bottom: 2px solid #e8eef6;
