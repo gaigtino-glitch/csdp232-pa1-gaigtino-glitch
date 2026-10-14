@@ -42,14 +42,19 @@ main {
   padding-left: 4px;
 }
 
-nav a {
+.nav-bar {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-link {
   color: #e8eef6;
   text-decoration: none;
   padding: 8px 14px;
   border-radius: 6px;
 }
 
-nav a:hover {
+.nav-link:hover {
   color: #2e5584;
   background-color: #e8eef6;
 }
