@@ -110,6 +110,11 @@ section {
   margin-top: 24px;
 }
 
+#intro {
+  background-color: #f4f7fb;
+  padding: 16px;
+}
+
 main a {
   color: #2e5584;
 }
