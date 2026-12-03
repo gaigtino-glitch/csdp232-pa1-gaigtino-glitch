@@ -1,19 +1,19 @@
-# PA1 — Styled Website · <Your Name> (@<your-github-username>)
+# PA1 — Styled Website · Valentino (@gaigtino-glitch)
 
 CSDP 232 · Internet Programming · Fall 2026
 
 ## About this site
 
-- Site I styled: <!-- write "my own HTML site" or "the supplied Hawk Study Spots site" -->
-- Pages: <!-- list every .html file -->
+- Site I styled: the supplied Hawk Study Spots site
+- Pages: index.html, spots.html, tips.html
 - How to view: download or clone this repository and open `index.html` in a browser.
 
 ## Color and contrast check
 
 | Text | Text color | Background color | Contrast ratio (from DevTools) |
 |---|---|---|---|
-| Body text | | | |
-| Link text | | | |
+| Body text | #000000 | #ffffff | 21:1 |
+| Link text | #2e5584 | #ffffff | 7.6:1 |
 
 ## Cascade log
 
@@ -40,16 +40,16 @@ The `<p>` inside `<header>` inherits `color: #e8eef6` from the `header` rule. `c
 `header` has `padding: 16px`, but that padding does not pass down to the `<h1>` or `<p>` inside it. You can tell because if you check the `<h1>` in DevTools, it shows no padding coming from the header. Layout properties like padding and margin stop at the element they are set on.
 
 ### 3. DevTools evidence
-<!-- Describe what your screenshot shows. The image file is screenshots/devtools-cascade.png -->
+
+The screenshot shows the Styles pane in DevTools with the `<h1>` inside `<header>` selected. You can see two color rules listed. The `header` rule is crossed out, which means the browser recognized it but did not apply it. Right below it, the `header h1` rule shows `color: #ffffff` with no strikethrough, which is the one actually being used. The crossed-out line is DevTools showing you exactly where the cascade made its decision.
 
 ![DevTools Styles pane showing a crossed-out declaration](screenshots/devtools-cascade.png)
 
 ## Validation
 
-<!-- Paste the CSS validator result into screenshots/css-validation.png.
-     Write one sentence: how many errors did the validator report for your final CSS? -->
+The W3C CSS Validator reported zero errors for my final style.css.
 
-![W3C CSS Validator result](screenshots/css-validation.png)
+![W3C CSS Validator result](screenshots/screenshot-cssValid.png)
 
 ## AI use statement
 
