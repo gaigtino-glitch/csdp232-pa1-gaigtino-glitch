@@ -7,15 +7,21 @@
      1. Page basics   2. Header and navigation   3. Content
      4. Tables and lists   5. Footer
    ========================================================== */
+/* 1. Page basics */
+
 * {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
 }
 
 body {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: rgb(255, 255, 255);
 }
+
+/* 2. Header and navigation */
 
 header {
   background-color: #2e5584;
@@ -36,23 +42,38 @@ main {
   padding-left: 4px;
 }
 
-nav a {
+.nav-bar {
+  display: flex;
+  gap: 4px;
+}
+
+.nav-link {
   color: #e8eef6;
   text-decoration: none;
   padding: 8px 14px;
   border-radius: 6px;
 }
 
-nav a:hover {
+.nav-link:hover {
   color: #2e5584;
   background-color: #e8eef6;
 }
 
-article {
+.nav-link:focus {
+  outline: 3px solid #e8eef6;
+}
+
+/* 3. Content */
+
+.card {
   border-radius: 5px;
   padding: 10px;
   color: #e8eef6;
   background-color: #2e5584;
+}
+
+.featured {
+  border: 2px solid #ffffff;
 }
 
 .article-container {
@@ -60,6 +81,8 @@ article {
   grid-template-columns: 1fr 1fr 1fr;
   gap: 5px;
 }
+
+/* 5. Footer */
 
 footer {
   background-color: #2e5584;
@@ -71,7 +94,16 @@ footer p {
   padding: 5px;
 }
 
+h1, h2 {
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
 h2 {
+  font-size: 1.3rem;
   color: #2e5584;
   padding-bottom: 6px;
   border-bottom: 2px solid #e8eef6;
@@ -82,9 +114,20 @@ section {
   margin-top: 24px;
 }
 
+#intro {
+  background-color: #f4f7fb;
+  padding: 16px;
+}
+
 main a {
   color: #2e5584;
 }
+
+a[target="_blank"] {
+  text-decoration: underline;
+}
+
+/* 4. Tables and lists */
 
 table {
   width: 100%;
