@@ -17,27 +17,40 @@
 // A1. Return the amount as a string with a dollar sign and exactly 2 decimals.
 //     formatPrice(45) -> "$45.00"     formatPrice(7.5) -> "$7.50"
 function formatPrice(amount) {
-  // TODO
+  return "$" + amount.toFixed(2);
 }
 
 // A2. Return the price after the discount for the condition, rounded to cents:
 //     "new" no discount, "good" 10% off, "fair" 25% off, any other condition no discount.
 //     discountedPrice(40, "good") -> 36     discountedPrice(45, "fair") -> 33.75
 function discountedPrice(price, condition) {
-  // TODO
+  if (condition === "good") {
+    return Math.round(price * 0.90 * 100) / 100;
+  } else if (condition === "fair") {
+    return Math.round(price * 0.75 * 100) / 100;
+  } else {
+    return price;
+  }
 }
 
 // A3. Return one line: title (course) - condition - price, with " [SOLD]" at the end
 //     when the listing is sold. Use a template literal and call formatPrice.
 //     "Calculus I (MATH 210) - good - $45.00"
 function describeListing(listing) {
-  // TODO
+  const base = `${listing.title} (${listing.course}) - ${listing.condition} - ${formatPrice(listing.price)}`;
+  if (listing.sold) {
+    return base + " [SOLD]";
+  }
+  return base;
 }
 
 // A4. Return true when the listing is NOT sold AND its price is at most the budget;
 //     otherwise return false.
 function canBuy(listing, budget) {
-  // TODO
+  if (!listing.sold && listing.price <= budget) {
+    return true;
+  }
+  return false;
 }
 
 
@@ -46,37 +59,63 @@ function canBuy(listing, budget) {
 // B5. Return the number of listings that are not sold.
 //     Required technique: a for...of or for loop with a counter.
 function countAvailable(listings) {
-  // TODO
+  let count = 0;
+  for (const listing of listings) {
+    if (!listing.sold) {
+      count++;
+    }
+  }
+  return count;
 }
 
 // B6. Return the listing whose id matches, or null if there is none.
 //     Required technique: find, then return null instead of undefined.
 function findListing(listings, id) {
-  // TODO
+  const result = listings.find(listing => listing.id === id);
+  if (result === undefined) {
+    return null;
+  }
+  return result;
 }
 
 // B7. Return an array of the listings for that course code ([] when none match).
 //     Required technique: filter.
 function listingsForCourse(listings, course) {
-  // TODO
+  return listings.filter(listing => listing.course === course);
 }
 
 // B8. Return an array of the TITLES of the listings the buyer can afford.
 //     Required technique: filter, then map; call your canBuy inside filter.
 function affordableTitles(listings, budget) {
-  // TODO
+  return listings.filter(listing => canBuy(listing, budget)).map(listing => listing.title);
 }
 
 // B9. Return the UNSOLD listing with the lowest price; null if no listing is unsold.
 //     If prices tie, return the first one.
 //     Required technique: a loop with the "smallest so far" pattern.
 function cheapestAvailable(listings) {
-  // TODO
+  let cheapest = null;
+  for (const listing of listings) {
+    if (!listing.sold) {
+      if (cheapest === null || listing.price < cheapest.price) {
+        cheapest = listing;
+      }
+    }
+  }
+  return cheapest;
 }
 
 // B10. Return an object { seller, count, total } describing that seller's UNSOLD
 //      listings, with total rounded to cents.
 //      Required technique: a loop with a counter and a running total.
 function sellerSummary(listings, seller) {
-  // TODO
+  let count = 0;
+  let total = 0;
+  for (const listing of listings) {
+    if (listing.seller === seller && !listing.sold) {
+      count++;
+      total += listing.price;
+    }
+  }
+  return { seller, count, total: Math.round(total * 100) / 100 };
 }
